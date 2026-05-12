@@ -21,6 +21,7 @@ export const metadata: Metadata = {
   generator: 'ResidanatTracker',
   icons: {
     icon: '/logo.png',
+    apple: '/apple-icon.png',
   },
 }
 
